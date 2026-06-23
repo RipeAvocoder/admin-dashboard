@@ -15,12 +15,17 @@
       </div>
         <ul class="account-nav">
           <li><img id="notification-icon" src="images/bell-ring-outline.svg" alt=""></li>
-          <li><img id="profile-picture" src="images/ripeavocoder.png" alt="Profile picture"></li>
+          <li><img class="profile-picture" src="images/ripeavocoder.png" alt="Profile picture"></li>
           <li>Morgan Oakley</li>
         </ul>
       <div class="welcome-profile">
-        <p>Hi there,</p>
-        <h2>Morgan Oakley(@morgan)</h1>
+        <div>
+          <img id="welcome-profile-picture" src="images/ripeavocoder.png" alt="Profile picture">
+        </div>
+        <div>
+          <p>Hi there,</p>
+          <h2>Morgan Oakley(@morgan)</h1>
+        </div>
       </div>
         <ul class="share-buttons">
           <li><button>New</button></li>
@@ -56,9 +61,9 @@
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut eu bibendum sapien.</p>
           </div>
           <ul class="project-buttons">
-            <li><a href="">A</a></li>
-            <li><a href="">B</a></li>
-            <li><a href="">C</a></li>
+            <li><a href=""><img src="/images/star-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/eye-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/share-variant-outline.svg" alt=""></a></li>
           </ul>
         </div>
         <div class="card">
@@ -67,9 +72,9 @@
             <p>Ut posuere justo a sapien ultricies, sed maximus ligula tristique. Donec a auctor urna. Sed in imperdiet nunc.</p>
           </div>
           <ul class="project-buttons">
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
+            <li><a href=""><img src="/images/star-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/eye-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/share-variant-outline.svg" alt=""></a></li>
           </ul>
         </div>
         <div class="card">
@@ -78,9 +83,9 @@
             <p>Etiam mattis orci vel risus efficitur, in pretium quam maximus.</p>
           </div>
           <ul class="project-buttons">
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
+            <li><a href=""><img src="/images/star-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/eye-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/share-variant-outline.svg" alt=""></a></li>
           </ul>
         </div>
         <div class="card">
@@ -89,9 +94,9 @@
             <p>Etiam sit amet urna sed ipsum molestie bibendum nec quis sapien. Sed tristique diam eget elementum finibus.</p>
           </div>
           <ul class="project-buttons">
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
+            <li><a href=""><img src="/images/star-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/eye-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/share-variant-outline.svg" alt=""></a></li>
           </ul>
         </div>
         <div class="card">
@@ -100,9 +105,9 @@
             <p>Praesent posuere at risus facilisis tempus.</p>
           </div>
           <ul class="project-buttons">
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
+            <li><a href=""><img src="/images/star-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/eye-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/share-variant-outline.svg" alt=""></a></li>
           </ul>
         </div>
         <div class="card">
@@ -111,36 +116,66 @@
             <p>Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
           </div>
           <ul class="project-buttons">
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
-            <li><a href="">Button</a></li>
+            <li><a href=""><img src="/images/star-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/eye-plus-outline.svg" alt=""></a></li>
+            <li><a href=""><img src="/images/share-variant-outline.svg" alt=""></a></li>
           </ul>
         </div>
       </div>
 
       <div class="content-sidebar">
         <div class="announcements">
-          <h3>Announcements</h3>
-          <ul class="card">
-            <h3>Site Maintenance</h3>
-            <li>Morbi massa urna, scelerisque a nulla id, ultricies venenatis tortor. Nullam imperdiet finibus nibh ut viverra...</li>
-
-            <h3>Community Share Day</h3>
-            <li>Etiam sit amet urna sed ipsum molestie bibendum nec quis sapien...</li>
-
-            <h3>Updated Privacy Policy</h3>
-            <li>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas...</li>
-          </ul>
+          <div>
+            <h3>Announcements</h3>
+          </div>
+          <div class="card">
+            <div class="announcement-card">
+                <h3>Site Maintenance</h3>
+                <p>Morbi massa urna, scelerisque a nulla id, ultricies venenatis tortor. Nullam imperdiet finibus nibh ut viverra...</p>
+            </div>
+            <div class="announcement-card">
+              <h3>Community Share Day</h3>
+              <p>Etiam sit amet urna sed ipsum molestie bibendum nec quis sapien...</p>
+            </div>
+            <div class="announcement-card">
+              <h3>Updated Privacy Policy</h3>
+              <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas...</p>
+            </div>
+          </div>
         </div>
 
         <div class="trending">
-          <h3>Trending</h3>
-            <ul class="card">
-              <li>@tegan</li>
-              <li>@morgan</li>
-              <li>@kendall</li>
-              <li>@alex</li>
+          <div>
+            <h3>Trending</h3>
+          </div>
+          <div class="card">
+            <ul class="trending-grid">
+              <li><img class="profile-picture" src="/images/chibihunter.png" alt="">
+                <div>
+                  <p>@tegan</p>
+                  <p>World Peace Builder</p>
+                </div>
+              </li>
+              <li><img class="profile-picture" src="/images/Naruto.png" alt="">
+                <div>
+                  <p>@morgan</p>
+                  <p>Super Cool Project</p>
+                </div>
+              </li>
+              <li><img class="profile-picture" src="/images/Untitled design.jpg" alt="">
+                <div>
+                  <p>@kendall</p>
+                  <p>Life Changing App</p>
+                </div>
+              </li>
+              <li><img class="profile-picture" src="/images/Narutos.png" alt="">
+                <div>
+                  <p>@alex</p>
+                  <p>No Traffic Maker</p>
+                </div>
+              </li>
             </ul>
+          </div>
         </div>
       </div>
 
